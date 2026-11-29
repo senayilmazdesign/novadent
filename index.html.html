@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NovaDent | Ağız ve Diş Sağlığı Kliniği</title>
+<meta name="description" content="NovaDent diş kliniği: ağız ve diş sağlığı bilgilendirmesi, çalışma saatleri, iletişim ve randevu talebi.">
+<meta property="og:title" content="NovaDent | Ağız ve Diş Sağlığı Kliniği">
+<meta property="og:description" content="Ağız ve diş sağlığı bilgilendirmesi ve randevu talebi.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🦷%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&display=swap">
+<style>
+:root{--bg:#f4fbfa;--surface:#fff;--ink:#0b2e33;--muted:#4d6b70;--teal:#14919b;--mint:#bdefe6;--line:#d5e8e6;--wa:#1a8a4a}
+@media (prefers-color-scheme:dark){:root:not([data-contrast]){--bg:#071f23;--surface:#0e3036;--ink:#e6f6f4;--muted:#9bbcbc;--line:#1b4a50}}
+:root[data-contrast="high"]{--bg:#000;--surface:#000;--ink:#fff;--muted:#fff;--teal:#ffe600;--mint:#222;--line:#fff;--wa:#00a651}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:12px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Bricolage Grotesque",system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6;font-size:1.0625rem}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+a{color:var(--teal)}:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:var(--bg);padding:10px 14px;z-index:99}.skip:focus{left:8px}
+.demo{background:var(--ink);color:var(--bg);font-size:.875rem;padding:8px 0;text-align:center}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:14px;padding-bottom:14px;flex-wrap:wrap}
+.logo{font-weight:800;font-size:1.4rem;letter-spacing:-.5px;color:var(--ink);text-decoration:none}.logo img{height:36px;display:block}
+.tools{display:flex;gap:6px}.tools button{border:1.5px solid var(--line);background:var(--surface);color:var(--ink);border-radius:10px;padding:6px 10px;font:inherit;font-size:.9rem;cursor:pointer}
+nav{display:flex;gap:16px;flex-wrap:wrap}nav a{color:var(--muted);text-decoration:none;font-size:.95rem}nav a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:999px;font:600 1rem inherit;font-family:inherit;text-decoration:none;border:0;cursor:pointer;background:var(--teal);color:#fff}
+.btn.wa{background:var(--wa)}.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line)}.btn[disabled]{opacity:.6}
+:root[data-contrast="high"] .btn{color:#000}
+h1{font-size:clamp(2.1rem,6.5vw,3.9rem);line-height:1.06;letter-spacing:-1.5px;margin:0 0 16px;max-width:16ch;font-weight:800}
+h2{font-size:clamp(1.7rem,4.4vw,2.4rem);letter-spacing:-1px;margin:0 0 18px;line-height:1.15}
+.lead{color:var(--muted);max-width:50ch}.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+section{padding:38px 0}.hero{padding:24px 0 20px}
+.player{margin:20px 0 10px;border-radius:26px;overflow:hidden;background:linear-gradient(160deg,#0b2e33,#14919b);position:relative;aspect-ratio:16/9;max-height:440px}
+.player svg{width:100%;height:100%;display:block}
+.pp{position:absolute;left:14px;bottom:12px;width:38px;height:38px;border-radius:50%;border:0;background:rgba(255,255,255,.92);color:#0b2e33;cursor:pointer}
+.cap{font:700 22px "Bricolage Grotesque",sans-serif;fill:#fff;opacity:0;text-anchor:middle}
+.c1{animation:cp 9s infinite 0s}.c2{animation:cp 9s infinite 3s}.c3{animation:cp 9s infinite 6s}
+@keyframes cp{0%{opacity:0}6%,28%{opacity:1}34%,100%{opacity:0}}
+.tooth{transform-origin:400px 210px;animation:pop 9s ease-in-out infinite}
+@keyframes pop{0%{transform:scale(.7);opacity:0}8%{transform:scale(1);opacity:1}30%{transform:scale(1.04)}34%,100%{transform:scale(1);opacity:1}}
+.smile{stroke-dasharray:420;stroke-dashoffset:420;animation:dr 9s ease-in-out infinite}
+@keyframes dr{0%,60%{stroke-dashoffset:420}80%,100%{stroke-dashoffset:0}}
+.paused *{animation-play-state:paused!important}
+.list{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));border-top:1px solid var(--line)}.list div{padding:16px 16px 16px 0;border-bottom:1px solid var(--line);font-weight:600}
+.map-wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px;align-items:start}
+#arch{width:100%;height:auto;background:var(--surface);border:1px solid var(--line);border-radius:22px}
+.tg{cursor:pointer}.tg circle{fill:var(--surface);stroke:var(--teal);stroke-width:2.5}.tg:hover circle,.tg:focus circle,.tg.on circle{fill:var(--mint)}.tg:focus{outline:none}.tg:focus-visible circle{stroke-width:5}
+.panel,.card{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:20px}.panel h3,.card h3{margin:0 0 6px}.panel p{margin:6px 0;color:var(--muted)}
+.note{font-size:.9rem;color:var(--muted)}
+details{border-bottom:1px solid var(--line);padding:14px 0}summary{cursor:pointer;font-weight:600;font-size:1.1rem}details p{color:var(--muted);max-width:62ch;margin:8px 0}
+.team{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.av{width:64px;height:64px;border-radius:50%;background:linear-gradient(140deg,var(--teal),var(--mint));display:grid;place-items:center;font-weight:800;color:#fff;margin-bottom:12px;object-fit:cover}
+.badge{display:inline-block;font-size:.75rem;border:1px solid var(--line);border-radius:99px;padding:1px 8px;color:var(--muted);margin-left:6px}
+form{display:grid;gap:14px;max-width:560px}label{display:grid;gap:4px;font-weight:600;font-size:.95rem}
+input,select,textarea{font:inherit;padding:11px 12px;border-radius:12px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);width:100%}
+.chk{display:flex;gap:10px;align-items:flex-start;font-weight:400}.chk input{width:auto;margin-top:5px}
+.hp{position:absolute;left:-9999px}
+.status{min-height:1.5em;font-weight:600}
+.chat{display:grid;gap:10px;max-width:640px}.msgs{display:grid;gap:8px}.msg{background:var(--mint);color:var(--ink);padding:10px 14px;border-radius:16px}.msg.me{background:var(--surface);border:1px solid var(--line)}.msg.warn{background:#ffe5e0;color:#600}
+.qs{display:flex;gap:8px;flex-wrap:wrap}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0}
+table{border-collapse:collapse}td{padding:4px 18px 4px 0}
+footer{padding:30px 0 100px;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
+.fab{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));background:var(--wa);color:#fff;border-radius:999px;padding:13px 20px;font-weight:600;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.25);z-index:20}
+.legal{max-width:720px;margin:0 auto;padding:30px 20px}.legal h2{margin-top:28px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}.c1{opacity:1}.smile{stroke-dashoffset:0}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Ana içeriğe geç</a>
+<div id="app"></div>
+<noscript><p style="padding:24px">Bu sayfanın çalışması için JavaScript gerekir. Bize telefonla ulaşabilirsiniz.</p></noscript>
+<section id="yasal"><div class="wrap legal" style="padding-top:0">
+<h2>Aydınlatma Metni ve Yasal Bilgiler</h2>
+<p class="note"><strong>TASLAK.</strong> Bu metin örnek bir iskelettir. Yayından önce klinik ve hukuk danışmanı tarafından incelenmeli, köşeli parantezli alanlar doldurulmalıdır.</p>
+<h3>1. Veri sorumlusu</h3>
+<p>[Klinik unvanı], [adres], [e-posta], [telefon].</p>
+<h3>2. İşlenen veriler ve amaç</h3>
+<p>Randevu talep formunda paylaştığınız ad soyad, telefon, tercih edilen gün/saat ve iletişim tercihi; talebinizi değerlendirip sizinle iletişime geçmek amacıyla işlenir. [Hukuki sebep ve saklama süresi klinik tarafından belirtilmelidir.]</p>
+<h3>3. Aktarım</h3>
+<p>[Form sağlayıcısı / yurt dışı aktarımı varsa burada belirtilmelidir.]</p>
+<h3>4. Haklarınız</h3>
+<p>6698 sayılı KVKK’nın 11. maddesi kapsamındaki haklarınız için [başvuru yöntemi] üzerinden bize ulaşabilirsiniz.</p>
+<h3>5. Bilgilendirme notu</h3>
+<p>Bu sitedeki içerikler genel bilgilendirme amaçlıdır; muayene, tanı ve tedavinin yerine geçmez. Acil durumda 112’yi arayın veya en yakın sağlık kuruluşuna başvurun.</p>
+</div></section>
+<script>
+/* Her klinik için sadece bu dosyayı düzenleyin. */
+window.SITE_CONFIG = {
+  demo: true, // true: "örnek içerik" uyarıları görünür ve arama motorlarından gizlenir. Yayına almadan önce false yapın.
+  clinic: { name: "NovaDent", tagline: "Ağız ve diş sağlığı kliniği", logo: "" }, // logo: "logo.png"
+  colors: { primary: "#14919b", ink: "#0b2e33", soft: "#bdefe6" },
+  contact: {
+    phone: "0500 000 00 00",
+    whatsapp: "905000000000", // başında + olmadan, ülke kodu ile
+    email: "senayilmazank@gmail.com",
+    address: "Örnek Mah. Sağlık Cad. No: 12, İstanbul",
+    mapsQuery: "" // boşsa adres kullanılır
+  },
+  hours: [["Pazartesi – Cuma", "09.00 – 19.00"], ["Cumartesi", "10.00 – 16.00"], ["Pazar", "Kapalı"]],
+  social: [{ label: "Instagram", url: "" }, { label: "Facebook", url: "" }], // url boşsa gösterilmez
+  services: [
+    { title: "Muayene ve ağız bakımı" }, { title: "Diş taşı temizliği" }, { title: "Dolgu ve kanal tedavisi" },
+    { title: "İmplant" }, { title: "Ortodonti" }, { title: "Çocuk diş hekimliği" }
+  ],
+  doctors: [ // photo: "doktor1.jpg" (izin alınmış fotoğraf). Boşsa baş harfler gösterilir.
+    { name: "Dr. Örnek Ad Soyad", title: "Diş Hekimi", university: "Örnek Üniversitesi Diş Hekimliği Fakültesi", note: "", photo: "" }
+  ],
+  form: {
+    endpoint: "", // Örn. Formspree: "https://formspree.io/f/xxxxxxx". Boşsa form "gönderilmedi" der.
+    slots: ["09.00 – 12.00", "12.00 – 15.00", "15.00 – 19.00"],
+    contactPrefs: ["Telefon araması", "WhatsApp", "E-posta"]
+  },
+  assistant: { endpoint: "", emergency: "Şiddetli ağrı, yüzde şişlik, durmayan kanama, nefes veya yutma güçlüğü ya da kaza sonrası yaralanmada vakit kaybetmeden 112’yi arayın veya en yakın sağlık kuruluşuna başvurun." },
+  legalUrl: "#yasal",
+  credit: { name: "SenaDesign", email: "senayilmazank@gmail.com" },
+  faq: [
+    { q: "Diş fırçalama ne sıklıkla yapılmalı?", a: "Genel öneri, günde iki kez, yaklaşık iki dakika, florlu diş macunuyla fırçalamaktır. Kişiye özel öneri için diş hekiminize danışın." },
+    { q: "Diş eti kanaması normal mi?", a: "Diş etinin fırçalarken kanaması, diş eti iltihabının belirtilerinden biri olabilir. Sebebi ancak muayeneyle anlaşılır; kanama sürüyorsa diş hekimine başvurun." },
+    { q: "Çocuklar ilk ne zaman diş hekimine gitmeli?", a: "Genel olarak ilk süt dişi çıktığında ya da en geç bir yaş civarında bir kontrol önerilir. Takvimi çocuğun hekimi belirler." }
+  ],
+  info: [
+    { t: "Diş fırçalama", p: ["Günde iki kez, yaklaşık iki dakika fırçalamak genel bir öneridir.", "Florlu diş macunu ve yumuşak kıllı fırça tercih edilir. Fırça yıprandığında veya yaklaşık üç ayda bir yenilenir.", "Fırçayı diş eti çizgisine yaklaşık 45 derece tutup kısa, yumuşak hareketlerle kullanmak, dişeti yaralanmasını azaltır."] },
+    { t: "Diş ipi kullanımı", p: ["Diş fırçasının ulaşmadığı diş araları, günde bir kez diş ipiyle temizlenebilir.", "İpi dişin kenarına C şeklinde sarıp diş eti çizgisinin altına nazikçe indirmek gerekir. Zorlamak diş etine zarar verir.", "İlk günlerde hafif kanama olabilir; sürerse diş hekimine danışın."] },
+    { t: "Diş eti sağlığı", p: ["Plak temizlenmediğinde diş eti iltihabı gelişebilir. Belirtileri kızarıklık, şişlik ve kanamadır.", "Düzenli fırçalama, diş arası temizlik ve periyodik muayene, diş eti sağlığını destekler. Sigara kullanımı diş eti hastalıkları için risk faktörüdür.", "Belirtiler devam ediyorsa tanı için muayene gerekir."] },
+    { t: "Çocuklarda ağız bakımı", p: ["Dişler çıkmaya başladığında temizlik başlar. Hangi diş macunu ve ne miktarda kullanılacağı yaşa göre değişir; hekime danışın.", "Çocuk fırçalarken yetişkin gözetimi önerilir.", "Şekerli içeceklerin sık tüketimi ve biberonla uyutma, çürük riskini artırabilir."] },
+    { t: "Diş çürükleri", p: ["Çürük; dişte biriken plak bakterilerinin şekerleri asite çevirmesiyle oluşur.", "Şekerli yiyeceklerin sık tüketimi, yetersiz temizlik ve florlu ürünlerin kullanılmaması riski artırır.", "Çürük erken dönemde ağrı yapmayabilir. Düzenli kontrol bu yüzden önemlidir."] }
+  ],
+  infoSources: [
+    { name: "Türk Diş Hekimleri Birliği", url: "https://www.tdb.org.tr" },
+    { name: "Dünya Sağlık Örgütü, ağız sağlığı", url: "https://www.who.int/health-topics/oral-health" },
+    { name: "American Dental Association, MouthHealthy", url: "https://www.mouthhealthy.org" }
+  ],
+  teeth: { // Haritada seçilen diş grubunun bilgisi
+    kesici: { name: "Kesici dişler", text: "Ağzın önünde yer alır, yiyecekleri ısırıp kesmeye yardımcı olur ve konuşmada rol oynar." },
+    kopek: { name: "Köpek dişler", text: "Kesici dişlerin yanında bulunan sivri dişlerdir. Yiyecekleri yırtmaya yardımcı olur." },
+    kucuk: { name: "Küçük azı dişler", text: "Köpek dişlerin arkasında yer alır. Yiyecekleri parçalamaya ve ezmeye yardımcı olur." },
+    buyuk: { name: "Büyük azı dişler", text: "Ağzın arka bölümünde bulunur ve çiğnemede en geniş yüzeyi sağlar. Yüzeylerindeki girinti çıkıntılar temizliği zorlaştırabilir." },
+    care: "Her dişin temizliği için fırçalama ve diş arası temizlik önerilir. Bu bilgi genel bir anlatımdır; şikâyetiniz varsa muayene olun."
+  }
+};
+</script>
+<script>
+(function () {
+  "use strict";
+  var C = window.SITE_CONFIG, d = document, root = d.documentElement, app = d.getElementById("app");
+
+  function h(tag, attrs) {
+    var e = d.createElement(tag), kids = Array.prototype.slice.call(arguments, 2);
+    for (var k in attrs || {}) {
+      var v = attrs[k];
+      if (v === false || v == null) continue;
+      if (k === "class") e.className = v;
+      else if (k.slice(0, 2) === "on") e.addEventListener(k.slice(2), v);
+      else e.setAttribute(k, v === true ? "" : v);
+    }
+    kids.forEach(function add(c) {
+      if (c == null || c === false) return;
+      if (Array.isArray(c)) return c.forEach(add);
+      e.append(c.nodeType ? c : d.createTextNode(c));
+    });
+    return e;
+  }
+  function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } }
+  var P = C.contact;
+  function wa(msg) { return "https://wa.me/" + P.whatsapp + "?text=" + encodeURIComponent(msg); }
+  function tel() { return "tel:" + P.phone.replace(/[^\d+]/g, "").replace(/^0/, "+90"); }
+  var mq = encodeURIComponent(P.mapsQuery || P.address);
+
+  /* Tema, başlık, erişilebilirlik */
+  root.style.setProperty("--teal", C.colors.primary);
+  root.style.setProperty("--ink", C.colors.ink);
+  root.style.setProperty("--mint", C.colors.soft);
+  d.title = C.clinic.name + " | " + C.clinic.tagline;
+  if (C.demo) { var m = h("meta", { name: "robots", content: "noindex" }); d.head.append(m); }
+  var scale = parseInt(store("fs"), 10) || 100;
+  function applyScale(n) { scale = Math.max(80, Math.min(160, n)); root.style.fontSize = scale + "%"; store("fs", scale); }
+  applyScale(scale);
+  if (store("contrast") === "1") root.setAttribute("data-contrast", "high");
+  function toggleContrast(b) {
+    var on = root.getAttribute("data-contrast") !== "high";
+    if (on) root.setAttribute("data-contrast", "high"); else root.removeAttribute("data-contrast");
+    store("contrast", on ? "1" : "0"); b.setAttribute("aria-pressed", on);
+  }
+
+  /* Üst bölüm */
+  var cbtn = h("button", { type: "button", "aria-pressed": root.getAttribute("data-contrast") === "high", onclick: function () { toggleContrast(cbtn); } }, "Kontrast");
+  var header = h("header", null, h("div", { class: "wrap" },
+    h("a", { class: "logo", href: "#main", "aria-label": C.clinic.name + " ana sayfa" }, C.clinic.logo ? h("img", { src: C.clinic.logo, alt: C.clinic.name, height: 36 }) : C.clinic.name),
+    h("nav", { "aria-label": "Ana menü" },
+      [["#hizmetler", "Tedaviler"], ["#dis-haritasi", "Diş haritası"], ["#bilgi", "Bilgi merkezi"], ["#asistan", "Bilgi asistanı"], ["#ekip", "Hekimler"], ["#randevu", "Randevu talebi"], ["#iletisim", "İletişim"]]
+        .map(function (l) { return h("a", { href: l[0] }, l[1]); })),
+    h("div", { class: "tools", role: "group", "aria-label": "Erişilebilirlik" },
+      h("button", { type: "button", "aria-label": "Yazıyı küçült", onclick: function () { applyScale(scale - 10); } }, "A−"),
+      h("button", { type: "button", "aria-label": "Yazıyı büyüt", onclick: function () { applyScale(scale + 10); } }, "A+"),
+      cbtn)));
+
+  var SVG = '<svg viewBox="0 0 800 450" role="img" aria-label="Diş ve gülümseme animasyonu"><circle cx="140" cy="90" r="120" fill="#fff" opacity=".06"/><circle cx="680" cy="380" r="170" fill="#fff" opacity=".06"/><g class="tooth"><path d="M330 120c20-22 50-16 70-6 20-10 50-16 70 6 22 26 10 62 2 96-6 30-8 78-26 78-16 0-14-50-30-50h-32c-16 0-14 50-30 50-18 0-20-48-26-78-8-34-20-70 2-96z" fill="#fff"/></g><path d="M300 365c60 36 140 36 200 0" class="smile" stroke="#bdefe6" stroke-width="9" fill="none" stroke-linecap="round"/><text class="cap c1" x="400" y="62">Hoş geldiniz</text><text class="cap c2" x="400" y="62">Bilgi alın</text><text class="cap c3" x="400" y="62">Randevu talebi iletin</text></svg>';
+  var player = h("div", { class: "player" });
+  player.innerHTML = SVG; // sabit, güvenilir metin; kullanıcı verisi içermez
+  var pp = h("button", { class: "pp", type: "button", "aria-label": "Animasyonu durdur", onclick: function () {
+    var x = player.classList.toggle("paused"); pp.textContent = x ? "▶" : "❚❚"; pp.setAttribute("aria-label", x ? "Animasyonu oynat" : "Animasyonu durdur");
+  } }, "❚❚");
+  player.append(pp);
+
+  var hero = h("section", { class: "hero" }, h("div", { class: "wrap" },
+    h("h1", null, "Ağız ve diş sağlığı hakkında bilgi alın."),
+    h("p", { class: "lead" }, "Bu sayfa bilgilendirme amaçlıdır; muayene ve tanı yerine geçmez. Randevu talebinizi iletebilir veya bize ulaşabilirsiniz."),
+    h("div", { class: "cta" }, h("a", { class: "btn", href: "#randevu" }, "Randevu talebi gönder"),
+      h("a", { class: "btn wa", href: wa("Merhaba, bilgi almak istiyorum."), target: "_blank", rel: "noopener" }, "WhatsApp ile yazın")),
+    player));
+
+  /* Hizmetler */
+  var services = h("section", { id: "hizmetler" }, h("div", { class: "wrap" }, h("h2", null, "Hizmet başlıkları"),
+    h("div", { class: "list" }, C.services.map(function (s) { return h("div", null, s.title); }))));
+
+  /* Diş haritası */
+  var NS = "http://www.w3.org/2000/svg";
+  function se(n, a) { var e = d.createElementNS(NS, n); for (var k in a) e.setAttribute(k, a[k]); return e; }
+  function typeOf(i) { var q = Math.min(i, 15 - i); return q < 2 ? "kesici" : q < 3 ? "kopek" : q < 5 ? "kucuk" : "buyuk"; }
+  var panel = h("div", { class: "panel", "aria-live": "polite" }, h("h3", null, "Bir dişe veya bölgeye dokunun"),
+    h("p", null, "Seçtiğiniz dişin grubu hakkında genel bilgi burada görünür."));
+  var arch = se("svg", { id: "arch", viewBox: "0 0 800 440", role: "group", "aria-label": "Diş şeması: ok tuşları yerine Tab ile gezip Enter ile seçin" });
+  var sel = null;
+  [["Üst çene", 215, -1], ["Alt çene", 235, 1]].forEach(function (jaw) {
+    for (var i = 0; i < 16; i++) {
+      var t = Math.PI * (i + 0.5) / 16, x = 400 - 300 * Math.cos(t);
+      var y = jaw[2] < 0 ? 215 - 150 * Math.sin(t) : 225 + 150 * Math.sin(t);
+      var ty = typeOf(i), r = ty === "buyuk" ? 24 : ty === "kesici" ? 16 : 19;
+      var side = i < 8 ? "sağ" : "sol", info = C.teeth[ty];
+      var g = se("g", { class: "tg", tabindex: 0, role: "button", "aria-label": jaw[0] + ", " + side + " taraf, " + info.name });
+      g.append(se("circle", { cx: x.toFixed(1), cy: y.toFixed(1), r: r }));
+      (function (g, info) {
+        function pick() {
+          if (sel) sel.classList.remove("on"); sel = g; g.classList.add("on");
+          panel.replaceChildren(h("h3", null, info.name), h("p", null, info.text), h("p", null, C.teeth.care),
+            h("p", { class: "note" }, "Bilgilendirme amaçlıdır. Tanı koymaz, muayenenin yerine geçmez."));
+        }
+        g.addEventListener("click", pick);
+        g.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); pick(); } });
+      })(g, info);
+      arch.append(g);
+    }
+  });
+  var toothMap = h("section", { id: "dis-haritasi" }, h("div", { class: "wrap" }, h("h2", null, "Diş haritası"),
+    h("div", { class: "map-wrap" }, arch, panel)));
+
+  /* Bilgi merkezi */
+  var info = h("section", { id: "bilgi" }, h("div", { class: "wrap" }, h("h2", null, "Ağız sağlığı bilgi merkezi"),
+    C.info.map(function (it) { return h("details", null, h("summary", null, it.t), it.p.map(function (p) { return h("p", null, p); })); }),
+    h("p", { class: "note" }, "Bu içerikler genel bilgilendirmedir, muayene ve tanı yerine geçmez. Kaynaklar: ",
+      C.infoSources.map(function (s, i) { return [i ? ", " : "", h("a", { href: s.url, target: "_blank", rel: "noopener" }, s.name)]; }),
+      ". Yayından önce klinik içerikleri doğrulamalıdır.")));
+
+  /* Bilgi asistanı */
+  var emerg = /(şiddetli|dayanılmaz|kanama.*dur|durmuyor|nefes|yutkun|yüz.*şiş|şişlik|kaza|darbe|bilinç|ateş)/i;
+  var msgs = h("div", { class: "msgs", "aria-live": "polite" });
+  function say(t, cls) { msgs.append(h("div", { class: "msg " + (cls || "") }, t)); }
+  var chat = h("div", { class: "chat" }, msgs);
+  if (C.assistant.endpoint) {
+    var ta = h("input", { type: "text", "aria-label": "Sorunuz", maxlength: 300, placeholder: "Genel bir soru yazın" });
+    chat.append(h("form", { onsubmit: function (e) {
+      e.preventDefault(); var q = ta.value.trim(); if (!q) return; ta.value = ""; say(q, "me");
+      if (emerg.test(q)) say(C.assistant.emergency, "warn");
+      fetch(C.assistant.endpoint, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ message: q }) })
+        .then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (j) { say(j.reply); })
+        .catch(function () { say("Yanıt alınamadı. Lütfen kliniği arayın."); });
+    } }, ta, h("button", { class: "btn", type: "submit" }, "Gönder")));
+  } else {
+    chat.append(h("p", { class: "note" }, "Serbest soru yanıtlama şu an kapalı; yapay zekâ bağlantısı kurulmadı. Aşağıdaki hazır, genel bilgileri seçebilirsiniz."));
+  }
+  chat.append(h("div", { class: "qs" }, C.faq.map(function (f) {
+    return h("button", { type: "button", class: "btn ghost", onclick: function () { say(f.q, "me"); say(f.a); } }, f.q);
+  })));
+  chat.append(h("p", { class: "note" }, "Asistan teşhis koymaz ve tedavi önermez. ", C.assistant.emergency));
+  var assistant = h("section", { id: "asistan" }, h("div", { class: "wrap" }, h("h2", null, "Ağız sağlığı bilgi asistanı"), chat));
+
+  /* Hekimler */
+  var doctors = h("section", { id: "ekip" }, h("div", { class: "wrap" }, h("h2", null, "Hekimlerimiz"),
+    h("div", { class: "team" }, C.doctors.map(function (dr) {
+      var ini = dr.name.replace(/^Dr\.?\s*/i, "").split(/\s+/).map(function (w) { return w[0]; }).slice(0, 2).join("").toUpperCase();
+      return h("div", { class: "card" },
+        dr.photo ? h("img", { class: "av", src: dr.photo, alt: dr.name, width: 64, height: 64, loading: "lazy" }) : h("div", { class: "av", "aria-hidden": "true" }, ini),
+        h("h3", null, dr.name, C.demo && h("span", { class: "badge" }, "örnek")),
+        h("p", { class: "note" }, dr.title), h("p", { class: "note" }, dr.university), dr.note && h("p", { class: "note" }, dr.note));
+    })),
+    C.demo && h("p", { class: "note" }, "Bu bölümdeki kişi ve unvan bilgileri örnektir. Gerçek bilgiler ve fotoğraflar, ilgili kişinin onayıyla config.js dosyasından girilir.")));
+
+  /* Randevu talep formu */
+  var today = new Date().toISOString().slice(0, 10);
+  var status = h("p", { class: "status", role: "status", "aria-live": "polite" });
+  var waFallback = h("a", { class: "btn wa", hidden: true, target: "_blank", rel: "noopener" }, "WhatsApp ile yazın");
+  var sendBtn = h("button", { class: "btn", type: "submit" }, "Talebi gönder");
+  var form = h("form", { novalidate: true, "aria-label": "Randevu talep formu" },
+    h("label", null, "Ad soyad", h("input", { name: "adSoyad", required: true, autocomplete: "name", maxlength: 80 })),
+    h("label", null, "Telefon", h("input", { name: "telefon", type: "tel", required: true, autocomplete: "tel", pattern: "[0-9+ ()-]{10,18}", inputmode: "tel" })),
+    h("label", null, "Tercih edilen gün", h("input", { name: "gun", type: "date", required: true, min: today })),
+    h("label", null, "Tercih edilen saat aralığı", h("select", { name: "saat", required: true }, h("option", { value: "" }, "Seçin"), C.form.slots.map(function (s) { return h("option", { value: s }, s); }))),
+    h("label", null, "İletişim tercihi", h("select", { name: "iletisim", required: true }, h("option", { value: "" }, "Seçin"), C.form.contactPrefs.map(function (s) { return h("option", { value: s }, s); }))),
+    h("div", { class: "hp", "aria-hidden": "true" }, h("input", { name: "website", tabindex: -1, autocomplete: "off" })),
+    h("label", { class: "chk" }, h("input", { type: "checkbox", name: "aydinlatma", required: true }),
+      h("span", null, h("a", { href: C.legalUrl }, "Aydınlatma metnini"), " okudum. Bilgilerimin randevu talebim için işlenmesini kabul ediyorum.")),
+    h("p", { class: "note" }, "Lütfen sağlık şikâyeti veya hastalık bilgisi yazmayın. Bu form bir randevu oluşturmaz; talebiniz kliniğe iletildikten sonra klinik sizinle iletişime geçer."),
+    sendBtn, status, waFallback);
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    if (form.website.value) return;
+    if (!form.checkValidity()) { form.reportValidity(); status.textContent = "Lütfen zorunlu alanları doldurun."; return; }
+    var data = {}; new FormData(form).forEach(function (v, k) { data[k] = v; }); delete data.website;
+    data.onayZamani = new Date().toISOString();
+    if (!C.form.endpoint) {
+      status.textContent = "Bu formun gönderim bağlantısı henüz kurulmadı, talebiniz iletilmedi. WhatsApp ile yazabilirsiniz.";
+      waFallback.href = wa("Merhaba, randevu talebi iletmek istiyorum. Ad: " + data.adSoyad + ", gün: " + data.gun + ", saat: " + data.saat + ". Tercih: " + data.iletisim);
+      waFallback.hidden = false; return;
+    }
+    sendBtn.disabled = true; status.textContent = "Gönderiliyor…";
+    fetch(C.form.endpoint, { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify(data) })
+      .then(function (r) {
+        if (!r.ok) throw 0;
+        status.textContent = "Talebiniz kliniğe iletildi. Bu bir randevu onayı değildir; klinik sizinle iletişime geçerek uygun zamanı netleştirecektir.";
+        form.reset();
+      })
+      .catch(function () { status.textContent = "Talep gönderilemedi. Lütfen telefon veya WhatsApp ile deneyin."; })
+      .then(function () { sendBtn.disabled = false; });
+  });
+  var appt = h("section", { id: "randevu" }, h("div", { class: "wrap" }, h("h2", null, "Randevu talebi"), form));
+
+  /* İletişim */
+  var contact = h("section", { id: "iletisim" }, h("div", { class: "wrap" }, h("h2", null, "İletişim"),
+    h("div", { class: "map-wrap" },
+      h("div", null, h("p", null, P.address, C.demo && h("span", { class: "badge" }, "örnek adres")),
+        h("div", { class: "row" },
+          h("a", { class: "btn", href: tel() }, "Ara: " + P.phone),
+          h("a", { class: "btn wa", href: wa("Merhaba, bilgi almak istiyorum."), target: "_blank", rel: "noopener" }, "WhatsApp"),
+          h("a", { class: "btn ghost", href: "mailto:" + P.email }, "E-posta")),
+        h("div", { class: "row" },
+          h("a", { class: "btn ghost", href: "https://www.google.com/maps/search/?api=1&query=" + mq, target: "_blank", rel: "noopener" }, "Haritada gör"),
+          h("a", { class: "btn ghost", href: "https://www.google.com/maps/dir/?api=1&destination=" + mq, target: "_blank", rel: "noopener" }, "Yol tarifi al")),
+        h("div", { class: "row" }, C.social.filter(function (s) { return s.url; }).map(function (s) { return h("a", { href: s.url, target: "_blank", rel: "noopener" }, s.label); }))),
+      h("div", null, h("h3", null, "Çalışma saatleri"), h("table", null, C.hours.map(function (r) { return h("tr", null, h("td", null, r[0]), h("td", null, r[1])); }))))));
+
+  var footer = h("footer", null, h("div", { class: "wrap" },
+    h("p", null, "© " + new Date().getFullYear() + " " + C.clinic.name + ". Bu sitedeki bilgiler genel bilgilendirme amaçlıdır; muayene, tanı ve tedavinin yerine geçmez."),
+    h("p", null, h("a", { href: C.legalUrl }, "Aydınlatma metni ve yasal bilgiler")),
+    C.demo && h("p", null, "Bu sayfa bir demo tasarımdır; isimler ve iletişim bilgileri örnektir. Tasarım: " + C.credit.name + " · ", h("a", { href: "mailto:" + C.credit.email }, C.credit.email))));
+
+  var fab = h("a", { class: "fab", href: wa("Merhaba, bilgi almak istiyorum."), target: "_blank", rel: "noopener", "aria-label": "WhatsApp ile yazın" }, "WhatsApp");
+
+  var main = h("main", { id: "main", tabindex: -1 }, hero, services, toothMap, info, assistant, doctors, appt, contact);
+  app.append(C.demo && h("div", { class: "demo" }, "Demo içerik: bu sayfadaki bilgiler örnektir."), header, main, footer, fab);
+})();
+</script>
+</body>
+</html>
